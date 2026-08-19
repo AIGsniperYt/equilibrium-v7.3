@@ -1,0 +1,29 @@
+{
+  "$schema": 1,
+  "project": {
+    "name": "Equilibrium",
+    "description": "Browser-based isometric souls-like survival RPG — chunked open world, melee/ranged combat, soul meter, crafting, and lore-driven progression, built on PixiJS.",
+    "url": "https://aigsniperyt.github.io/equilibrium-v7.3/",
+    "repo": "https://github.com/aigsniperyt/equilibrium-dev",
+    "category": "Games",
+    "tags": [
+      "pixijs",
+      "isometric",
+      "souls-like",
+      "javascript",
+      "browser-game"
+    ]
+  },
+  "release": {
+    "version": "V7",
+    "date": "2026-08-19",
+    "changelog": [
+      "optimised: the world no longer stutters when you explore far",
+      "changed: the freeze is even stronger",
+      "optimised: memory stays calm during long sessions"
+    ]
+  },
+  "media": {
+    "image": "./cover.png"
+  }
+}
