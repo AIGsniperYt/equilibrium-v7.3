@@ -15,7 +15,7 @@
     ]
   },
   "release": {
-    "version": "V7",
+    "version": "V7.3",
     "date": "2026-08-19",
     "changelog": [
       "optimised: the world no longer stutters when you explore far",
